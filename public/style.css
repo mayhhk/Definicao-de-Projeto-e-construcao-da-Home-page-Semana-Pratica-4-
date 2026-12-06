@@ -1,0 +1,313 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* =========================================================
+   Cabeçalho (logo + pesquisa + menu)
+   ========================================================= */
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 24px;
+    background-color: #bdb6b6;
+    border-bottom: 1px solid var(--painel);
+}
+
+.cabecalho .marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cabecalho .marca .marca-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--acento);
+    color: #fff;
+    font-weight: bold;
+}
+
+.cabecalho .marca .marca-nome {
+    padding: 6px 14px;
+    background-color: var(--painel);
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* ---------- Formulário de pesquisa ---------- */
+.cabecalho .busca {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    background-color: var(--painel);
+    border-radius: 6px;
+}
+
+.busca .busca-campo,
+.busca .busca-categoria {
+    padding: 6px 10px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    background-color: #fff;
+    font-size: 0.9rem;
+}
+
+.busca .busca-campo {
+    width: 200px;
+}
+
+.busca .busca-botao {
+    padding: 7px 14px;
+    border: 0;
+    border-radius: 4px;
+    background-color: var(--acento);
+    color: #fff;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.busca .busca-botao:hover {
+    background-color: var(--acento-escuro);
+}
+
+/* ---------- Menu ---------- */
+.menu .menu-lista {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+}
+
+.menu .menu-lista .menu-item .menu-link {
+    display: block;
+    padding: 6px 14px;
+    border: 1px solid var(--painel);
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.menu .menu-lista .menu-item .menu-link:hover {
+    background-color: var(--acento);
+    border-color: var(--acento);
+    color: #fff;
+}
+
+/* =========================================================
+   Conteúdo principal
+   ========================================================= */
+.principal {
+    max-width: var(--largura);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.principal > section {
+    padding: 40px 0;
+}
+
+.principal > section + section {
+    border-top: 1px solid var(--painel);
+}
+
+.principal .titulo-secao {
+    display: table;
+    margin: 0 auto 24px;
+    padding: 10px 40px;
+    background-color: var(--acento);
+    color: #1a1919;
+    font-size: 1.1rem;
+    font-weight: normal;
+    text-align: center;
+}
+
+/* ---------- Banner (home) ---------- */
+.destaque .banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.destaque .banner img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.destaque .banner .banner-legenda {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 12px 20px;
+    background-color: rgba(43, 38, 37, 0.7);
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+/* ---------- Cards ---------- */
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.cartoes .cartao {
+    background-color: var(--painel);
+    border-radius: 4px;
+    padding: 12px;
+    transition: transform 0.2s;
+}
+
+.cartoes .cartao:hover {
+    transform: translateY(-4px);
+}
+
+.cartao .cartao-link {
+    display: block;
+}
+
+.cartao .cartao-imagem {
+    position: relative;
+}
+
+.cartao .cartao-imagem img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background-color: var(--claro);
+}
+
+.cartao .cartao-imagem .cartao-etiqueta {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    padding: 3px 10px;
+    background-color: var(--acento);
+    color: #fff;
+    font-size: 0.75rem;
+    border-radius: 3px;
+}
+
+.cartao .cartao-texto {
+    padding: 12px 4px 4px;
+}
+
+.cartao .cartao-texto h3 {
+    margin-bottom: 4px;
+    font-size: 1.05rem;
+}
+
+.cartao .cartao-texto p {
+    font-size: 0.9rem;
+    color: var(--acento-escuro);
+}
+
+/* =========================================================
+   Rodapé
+   ========================================================= */
+.rodape {
+    margin-top: 20px;
+    padding: 24px;
+    background-color: #a39e9e;
+    border-top: 1px solid var(--painel);
+    text-align: center;
+}
+
+.rodape .rodape-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 28px;
+    margin-bottom: 14px;
+}
+
+.rodape .rodape-links a {
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--acento);
+    font-size: 0.9rem;
+}
+
+.rodape .rodape-links a:hover {
+    color: var(--acento);
+}
+
+.rodape .rodape-direitos {
+    font-size: 0.8rem;
+    color: var(--acento-escuro);
+}
+
+.rodape .rodape-direitos a {
+    text-decoration: underline;
+}
+
+/* =========================================================
+   Responsivo
+   ========================================================= */
+@media (max-width: 900px) {
+    .cabecalho {
+        justify-content: center;
+    }
+    .cartoes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cabecalho .busca {
+        width: 100%;
+    }
+    .busca .busca-campo {
+        flex: 1;
+        width: auto;
+        min-width: 0;
+    }
+    .menu .menu-lista {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .destaque .banner img {
+        height: 200px;
+    }
+    .cartoes {
+        grid-template-columns: 1fr;
+    }
+}

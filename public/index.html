@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+<body>
+  <header class="cabecalho" id="inicio">
+    <a href="#inicio" class="marca">
+      <span class="logo">M</span>
+      <span class="marca-nome">Logotipo</span>
+    </a>
+     <form class="busca" action="#" method="get" role="search">
+            <label class="sr-only" for="busca-texto">Buscar</label>
+            <input class="busca-campo" type="search" id="busca-texto" name="q" placeholder="Barra de pesquisa">
+
+            <button class="busca-botao" type="submit">Buscar</button>
+        </form>
+
+        <nav class="menu" aria-label="Menu principal">
+            <ul class="menu-lista">
+                <li class="menu-item"><a class="menu-link" href="#inicio">Atalho 1</a></li>
+                <li class="menu-item"><a class="menu-link" href="#destaque">Atalho 2</a></li>
+                <li class="menu-item"><a class="menu-link" href="#galeria">Atalho 3</a></li>
+                <li class="menu-item"><a class="menu-link" href="#contato">Atalho 4</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="principal">
+        <section class="destaque" id="destaque" aria-labelledby="titulo-destaque">
+            <h2 class="titulo-secao" id="titulo-destaque">Título da seção</h2>
+            <figure class="banner">
+                <img src="https://picsum.photos/id/29/1200/400" alt="Imagem de destaque" width="1200" height="400">
+                <figcaption class="banner-legenda">Legenda da imagem de destaque</figcaption>
+            </figure>
+        </section>
+
+        <section class="galeria" id="galeria" aria-labelledby="titulo-galeria">
+            <h2 class="titulo-secao" id="titulo-galeria">Título da seção</h2>
+            <div class="cartoes">
+                <article class="cartao">
+                    <a class="cartao-link" href="#">
+                        <div class="cartao-imagem">
+                            <img src="https://picsum.photos/id/10/400/400" alt="Imagem do card 1" width="400" height="400">
+                            <span class="cartao-etiqueta">Etiqueta</span>
+                        </div>
+                        <div class="cartao-texto">
+                            <h3>Título do card 1</h3>
+                            <p>Descrição curta do card 1.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="cartao">
+                    <a class="cartao-link" href="#">
+                        <div class="cartao-imagem">
+                            <img src="https://picsum.photos/id/11/400/400" alt="Imagem do card 2" width="400" height="400">
+                            <span class="cartao-etiqueta">Etiqueta</span>
+                        </div>
+                        <div class="cartao-texto">
+                            <h3>Título do card 2</h3>
+                            <p>Descrição curta do card 2.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="cartao">
+                    <a class="cartao-link" href="#">
+                        <div class="cartao-imagem">
+                            <img src="https://picsum.photos/id/12/400/400" alt="Imagem do card 3" width="400" height="400">
+                            <span class="cartao-etiqueta">Etiqueta</span>
+                        </div>
+                        <div class="cartao-texto">
+                            <h3>Título do card 3</h3>
+                            <p>Descrição curta do card 3.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="cartao">
+                    <a class="cartao-link" href="#">
+                        <div class="cartao-imagem">
+                            <img src="https://picsum.photos/id/13/400/400" alt="Imagem do card 4" width="400" height="400">
+                            <span class="cartao-etiqueta">Etiqueta</span>
+                        </div>
+                        <div class="cartao-texto">
+                            <h3>Título do card 4</h3>
+                            <p>Descrição curta do card 4.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="cartao">
+                    <a class="cartao-link" href="#">
+                        <div class="cartao-imagem">
+                            <img src="https://picsum.photos/id/14/400/400" alt="Imagem do card 5" width="400" height="400">
+                            <span class="cartao-etiqueta">Etiqueta</span>
+                        </div>
+                        <div class="cartao-texto">
+                            <h3>Título do card 5</h3>
+                            <p>Descrição curta do card 5.</p>
+                        </div>
+                    </a>
+                </article>
+                <article class="cartao">
+                    <a class="cartao-link" href="#">
+                        <div class="cartao-imagem">
+                            <img src="https://picsum.photos/id/15/400/400" alt="Imagem do card 6" width="400" height="400">
+                            <span class="cartao-etiqueta">Etiqueta</span>
+                        </div>
+                        <div class="cartao-texto">
+                            <h3>Título do card 6</h3>
+                            <p>Descrição curta do card 6.</p>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape" id="contato">
+        <nav class="rodape-links" aria-label="Links do rodapé">
+            <a href="#">Link 1</a>
+            <a href="#">Link 2</a>
+            <a href="#">Link 3</a>
+            <a href="#">Link 4</a>
+        </nav>
+        <p class="rodape-direitos">&copy; 2026 Todos os direitos reservados. Imagens de <a href="https://picsum.photos/">Lorem Picsum</a>.</p>
+    </footer>
+</body>
+</html>
+   
