@@ -1,5 +1,5 @@
 # atividade-pratica--semana-04
-* # Dados básicos:
+ # Dados básicos:
 * Seu nome: Maria Eduarda Nepomuceno Silveira
 * Número de matrícula:881532
 * Proposta de projeto escolhida: Pessoas e Produções / Coleções e Itens
